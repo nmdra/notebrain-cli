@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v2.15.1] - 2026-12-05
+
+### Fixed
+- Fetch the ONNX Runtime shared library from the official PyPI wheel, because the ONNX Runtime GitHub release assets were removed in November 2026 and broke embedder startup
+
 ## [v2.15.0] - 2026-11-23
 
 ### Added
@@ -391,6 +396,7 @@ This marks the official stable release of **NoteBrain CLI v1.0.0**! This release
 - **Automated CI/CD**: Added `GoReleaser` and GitHub Actions configuration for automated, cryptographically signed binary distribution and SBOM generation.
 - **Documentation**: Comprehensive README and `wiki/` documentation covering Installation, Commands, and Architecture.
 
-[Unreleased]: https://github.com/nmdra/notebrain-cli/compare/v2.15.0...HEAD
+[Unreleased]: https://github.com/nmdra/notebrain-cli/compare/v2.15.1...HEAD
+[v2.15.1]: https://github.com/nmdra/notebrain-cli/compare/v2.15.0...v2.15.1
 [v2.15.0]: https://github.com/nmdra/notebrain-cli/compare/v2.14.0...v2.15.0
 [v2.14.0]: https://github.com/nmdra/notebrain-cli/compare/v2.13.1...v2.14.0
