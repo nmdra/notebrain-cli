@@ -144,3 +144,19 @@ notebrain doctor --fix
 ```
 
 Do not remove the ChromaDB directory. The lock file and model cache are separate from the indexed vault data.
+
+## ONNX Runtime Recovery
+
+Semantic commands load a shared ONNX Runtime library. NoteBrain downloads the pinned library from PyPI and caches it at:
+
+```text
+~/.cache/notebrain/onnxruntime/libonnxruntime.so.1.23.1
+```
+
+If the download fails, install ONNX Runtime yourself (`pip install onnxruntime`) and point NoteBrain at the library:
+
+```bash
+export CHROMAGO_ONNX_RUNTIME_PATH=/path/to/libonnxruntime.so
+```
+
+NoteBrain uses the path from `CHROMAGO_ONNX_RUNTIME_PATH` (or `ONNXRUNTIME_LIB_PATH`) when it is set. Delete the cached file to force a fresh download.
