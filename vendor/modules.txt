@@ -122,7 +122,7 @@ github.com/jolestar/go-commons-pool/v2/concurrent
 # github.com/jotaen/kong-completion v0.0.15
 ## explicit; go 1.25
 github.com/jotaen/kong-completion
-# github.com/klippa-app/go-pdfium v1.21.5
+# github.com/klippa-app/go-pdfium v1.21.6
 ## explicit; go 1.26.0
 github.com/klippa-app/go-pdfium
 github.com/klippa-app/go-pdfium/enums
@@ -148,7 +148,7 @@ github.com/lucasb-eyer/go-colorful
 # github.com/mattn/go-runewidth v0.0.27
 ## explicit; go 1.23
 github.com/mattn/go-runewidth
-# github.com/modelcontextprotocol/go-sdk v1.9.0
+# github.com/modelcontextprotocol/go-sdk v1.9.1
 ## explicit; go 1.25.0
 github.com/modelcontextprotocol/go-sdk/auth
 github.com/modelcontextprotocol/go-sdk/internal/authutil
@@ -299,7 +299,7 @@ golang.org/x/oauth2/internal
 # golang.org/x/sync v0.25.0
 ## explicit; go 1.26.0
 golang.org/x/sync/errgroup
-# golang.org/x/sys v0.50.0
+# golang.org/x/sys v0.51.0
 ## explicit; go 1.26.0
 golang.org/x/sys/cpu
 golang.org/x/sys/unix
