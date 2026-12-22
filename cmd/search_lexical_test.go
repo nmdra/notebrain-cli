@@ -50,7 +50,7 @@ func TestSearchLexicalFallbackWhenAllBelowMinScore(t *testing.T) {
 	withFakeStore(t, fs)
 
 	out := captureStdout(t, func() {
-		if err := (&SearchCmd{ChunkDisplayFlags: ChunkDisplayFlags{MinScore: 0.4}}).runStatic(context.Background(), &Globals{Ctx: context.Background(), Format: formatText}, fs, searchTestEmbedder{}, []string{"Lecture"}, nil, nil); err != nil {
+		if err := (&SearchCmd{MinScore: 0.4}).runStatic(context.Background(), &Globals{Ctx: context.Background(), Format: formatText}, fs, searchTestEmbedder{}, []string{"Lecture"}, nil, nil); err != nil {
 			t.Errorf("runStatic: %v", err)
 		}
 	})
@@ -66,7 +66,7 @@ func TestSearchNoFallbackWhenAboveMinScore(t *testing.T) {
 	withFakeStore(t, fs)
 
 	out := captureStdout(t, func() {
-		if err := (&SearchCmd{ChunkDisplayFlags: ChunkDisplayFlags{MinScore: 0.4}}).runStatic(context.Background(), &Globals{Ctx: context.Background(), Format: formatText}, fs, searchTestEmbedder{}, []string{"lecture"}, nil, nil); err != nil {
+		if err := (&SearchCmd{MinScore: 0.4}).runStatic(context.Background(), &Globals{Ctx: context.Background(), Format: formatText}, fs, searchTestEmbedder{}, []string{"lecture"}, nil, nil); err != nil {
 			t.Errorf("runStatic: %v", err)
 		}
 	})

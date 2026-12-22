@@ -253,12 +253,10 @@ func parseAndRun(ctx context.Context, version, commit, date string, defaultConfi
 	versionStr := fmt.Sprintf("notebrain %s (commit: %s, built: %s)", version, commit, date)
 
 	cli := CLI{
-		Globals: Globals{
-			ChromaPath:    defaultChromaPath,
-			Ctx:           ctx,
-			VersionString: versionStr,
-			DefaultConfig: defaultConfig,
-		},
+		ChromaPath:    defaultChromaPath,
+		Ctx:           ctx,
+		VersionString: versionStr,
+		DefaultConfig: defaultConfig,
 	}
 
 	route, err := traceMCPRoute(versionStr, args)
