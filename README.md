@@ -9,7 +9,7 @@ NoteBrain includes a [local MCP server](wiki/MCP.md), an [AI agent skill](wiki/S
 [![Release](https://github.com/nmdra/notebrain-cli/actions/workflows/release.yml/badge.svg)](https://github.com/nmdra/notebrain-cli/actions/workflows/release.yml)
 [![GitHub release](https://img.shields.io/github/v/release/nmdra/notebrain-cli)](https://github.com/nmdra/notebrain-cli/releases)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/nmdra/notebrain-cli)
-[![License: MIT](https://img.shields.io/github/license/nmdra/notebrain-cli)](https://github.com/nmdra/notebrain-cli/blob/master/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/nmdra/notebrain-cli?style=social)](https://github.com/nmdra/notebrain-cli/stargazers)
 
 <p align="center">
@@ -218,4 +218,6 @@ This project uses [Conventional Commits](https://www.conventionalcommits.org/), 
 
 ## License
 
-[MIT License](LICENSE) — Copyright © 2026 nmdra
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) — Copyright © 2026 nmdra
+
+Permissive MIT-style terms for everyone except Anthropic, PBC. See [`LICENSE`](LICENSE) for the full terms.
