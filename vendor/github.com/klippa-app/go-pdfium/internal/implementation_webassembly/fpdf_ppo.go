@@ -100,6 +100,7 @@ func (p *PdfiumImplementation) FPDF_ImportPagesByIndex(request *requests.FPDF_Im
 		if err != nil {
 			return nil, err
 		}
+		defer p.Free(pageIndices)
 
 		for i := range request.PageIndices {
 			success := p.Module.Memory().WriteUint32Le(uint32(pageIndices)+(uint32(i)*uint32(p.CSizeInt())), uint32(request.PageIndices[i]))
@@ -170,7 +171,7 @@ func (p *PdfiumImplementation) FPDF_NewXObjectFromPage(request *requests.FPDF_Ne
 		return nil, err
 	}
 
-	res, err := p.call("FPDF_NewXObjectFromPage", *sourceDocHandle.handle, *destinationDocHandle.handle, *(*uint64)(unsafe.Pointer(&request.SourcePageIndex)))
+	res, err := p.call("FPDF_NewXObjectFromPage", *destinationDocHandle.handle, *sourceDocHandle.handle, *(*uint64)(unsafe.Pointer(&request.SourcePageIndex)))
 	if err != nil {
 		return nil, err
 	}
