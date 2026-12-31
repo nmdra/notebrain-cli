@@ -22,6 +22,7 @@ require (
 	go.abhg.dev/goldmark/mermaid v0.6.0
 	go.abhg.dev/goldmark/wikilink v0.6.0
 	golang.org/x/sys v0.51.0
+	gopkg.in/yaml.v2 v2.4.0
 )
 
 require (
@@ -71,5 +72,4 @@ require (
 	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/time v0.15.0 // indirect
 	google.golang.org/genai v1.65.0 // indirect
-	gopkg.in/yaml.v2 v2.4.0 // indirect
 )
