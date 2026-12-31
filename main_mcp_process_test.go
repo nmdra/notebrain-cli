@@ -205,7 +205,7 @@ func TestMCPProcess(t *testing.T) {
 		if init.ProtocolVersion != "2026-07-28" || init.ServerInfo == nil || init.ServerInfo.Name != "notebrain" || init.ServerInfo.Version == "" {
 			t.Fatalf("SDK negotiation: %+v", init)
 		}
-		if caps := init.Capabilities; caps == nil || caps.Tools == nil || caps.Resources != nil || caps.Prompts != nil {
+		if caps := init.Capabilities; caps == nil || caps.Tools == nil || caps.Resources == nil || caps.Prompts != nil || caps.Extensions["io.modelcontextprotocol/skills"] == nil {
 			t.Fatalf("unexpected server capabilities: %+v", caps)
 		}
 		assertMCPDiscovery(t, session)

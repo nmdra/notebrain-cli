@@ -42,6 +42,20 @@ Restart or reload the client after adding the server. Check that it lists nine `
 
 Use a returned `note_slug` as the `note` argument to `notebrain_get` or `notebrain_refs`. For example, pass `{"note": "message-brokers", "head": 2}` to `notebrain_get` if that slug exists in your index.
 
+## On-demand workflows
+
+Clients supporting the [Skills extension](https://modelcontextprotocol.io/extensions/skills/overview)
+can discover three workflows: synthesizing a topic, reviewing possible links,
+and finding gaps in the evidence. Call `skills/list` for their metadata and file
+manifests, or `skills/get` with a known skill URI. If you only want the
+instructions and already know the URI, one call is enough: send
+`resources/read` with `{"uri":"skill://note-synthesis/SKILL.md"}`.
+
+The workflows ship with the binary. Reading one does not need a vault, open
+the index, or run a tool. Using it works through the same nine retrieval
+tools; proposed links and drafts are not written back to your notes.
+Clients without the extension can continue calling those tools directly.
+
 ## Prerequisites and configuration
 
 - Install NoteBrain and its local Chroma runtime. Index the vault with the ordinary CLI before requesting note data. See [Installation](Installation.md).
